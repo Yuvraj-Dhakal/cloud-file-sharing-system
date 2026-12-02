@@ -17,7 +17,8 @@ const app = express();
 const allowedOrigins = [
   "https://yuvnext-five.vercel.app",
   "http://localhost:5173",
-  "http://localhost:3000"
+  "http://localhost:3000",
+"https://yuvnext-git-main-yuvraj-dhakals-projects.vercel.app"
 ];
 
 app.use(
